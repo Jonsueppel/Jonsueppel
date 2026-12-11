@@ -24,16 +24,16 @@
   <text x="646" y="31" class="label">LIVE KEV DATA</text>
 
   <text x="34" y="75" class="label">KNOWN EXPLOITED</text>
-  <text x="34" y="107" class="value">1815</text>
+  <text x="34" y="107" class="value">1825</text>
   <text x="252" y="75" class="label">ADDED · LAST 7 DAYS</text>
-  <text x="252" y="107" class="value">5</text>
+  <text x="252" y="107" class="value">14</text>
   <text x="500" y="75" class="label">CATALOG VERSION</text>
-  <text x="500" y="107" class="value">2026.12.08</text>
+  <text x="500" y="107" class="value">2026.12.10</text>
 
   <line x1="24" y1="126" x2="796" y2="126" stroke="#238636" stroke-width="1"/>
   <text x="34" y="145" class="label">LATEST CATALOG ENTRIES</text>
-  <text x="34" y="164" class="entry">CVE-2026-145693 · Microsoft · Exchange Server</text><text x="34" y="188" class="entry">CVE-2026-139934 · Microsoft · Azure API Management (APIM)</text><text x="34" y="212" class="entry">CVE-2026-80325 · Ping Identity · PingIDM</text>
+  <text x="34" y="164" class="entry">CVE-2026-136858 · JetBrains · TeamCity</text><text x="34" y="188" class="entry">CVE-2026-147577 · Fortinet · FortiAnalyzer and FortiManager</text><text x="34" y="212" class="entry">CVE-2026-0342 · Palo Alto Networks · PAN-OS</text>
 
   <text x="34" y="232" class="foot">Source: CISA Known Exploited Vulnerabilities Catalog</text>
-  <text x="588" y="232" class="foot">Refreshed 2026-12-10 03:20 UTC</text>
+  <text x="588" y="232" class="foot">Refreshed 2026-12-11 05:58 UTC</text>
 </svg>
