@@ -26,7 +26,7 @@
   <text x="34" y="75" class="label">KNOWN EXPLOITED</text>
   <text x="34" y="107" class="value">1867</text>
   <text x="252" y="75" class="label">ADDED · LAST 7 DAYS</text>
-  <text x="252" y="107" class="value">19</text>
+  <text x="252" y="107" class="value">16</text>
   <text x="500" y="75" class="label">CATALOG VERSION</text>
   <text x="500" y="107" class="value">2026.12.23</text>
 
@@ -35,5 +35,5 @@
   <text x="34" y="164" class="entry">CVE-2026-156442 · Quantum · CatDV</text><text x="34" y="188" class="entry">CVE-2026-156441 · Quantum · CatDV</text><text x="34" y="212" class="entry">CVE-2026-125615 · Six Apart · Movable Type</text>
 
   <text x="34" y="232" class="foot">Source: CISA Known Exploited Vulnerabilities Catalog</text>
-  <text x="588" y="232" class="foot">Refreshed 2026-12-24 18:56 UTC</text>
+  <text x="588" y="232" class="foot">Refreshed 2026-12-25 18:50 UTC</text>
 </svg>
